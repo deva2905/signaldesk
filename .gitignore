@@ -1,0 +1,14 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+dist/
+
+# Secrets & local caches
+.env
+backend/geocode_cache.json
+.DS_Store
